@@ -151,3 +151,10 @@ data/
 # Rollout videos and wandb logs
 rollouts/
 wandb/
+__pycache__/
+*.pyc
+outputs/
+experiments/logs/
+*.egg-info/
+LIBERO/
+experiments/robot/pybullet/
