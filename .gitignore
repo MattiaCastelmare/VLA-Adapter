@@ -158,3 +158,5 @@ experiments/logs/
 *.egg-info/
 LIBERO/
 experiments/robot/pybullet/
+LIBERO/
+experiments/robot/pybullet/
